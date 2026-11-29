@@ -1,2 +1,4 @@
 
 networkx>=3.2
+streamlit>=1.40
+matplotlib>=3.8
